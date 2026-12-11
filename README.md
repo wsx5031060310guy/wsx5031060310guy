@@ -15,6 +15,7 @@ I build small, well-tested tools for data and AI-agent workflows at [Sainso Tech
 | [cron-twinread](https://github.com/wsx5031060310guy/cron-twinread) | six Python and Node scheduler libraries reading the same cron expression |
 | [date-twinread](https://github.com/wsx5031060310guy/date-twinread) | Python and JavaScript parsers reading the same date string |
 | [email-twinread](https://github.com/wsx5031060310guy/email-twinread) | seven Python and JavaScript validators and the browser's `type=email` rule checking the same email address |
+| [slug-twinread](https://github.com/wsx5031060310guy/slug-twinread) | Python and JavaScript slug libraries and the heading-anchor generators of MkDocs, GitHub, Docusaurus and VitePress turning the same title into a URL slug or `#anchor` |
 
 For example, on the public airport-codes dataset pandas reads the text `NA` as missing, so 39,935 airports lose their continent (North America) without a warning:
 
@@ -22,7 +23,7 @@ For example, on the public airport-codes dataset pandas reads the text `NA` as m
 uvx csv-twinread data.csv
 ```
 
-All five are on PyPI and ship agent skills, so coding agents run the check before they swap readers. In Claude Code, `/plugin marketplace add wsx5031060310guy/twinread` and then `/plugin install twinread@twinread` adds all five skills.
+All six are on PyPI and ship agent skills, so coding agents run the check before they swap readers. In Claude Code, `/plugin marketplace add wsx5031060310guy/twinread` and then `/plugin install twinread@twinread` adds all six skills.
 
 #### Products for Taiwan's small businesses
 
