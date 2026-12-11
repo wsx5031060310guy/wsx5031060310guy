@@ -6,14 +6,22 @@ I build small, well-tested tools for data and AI-agent workflows at [Sainso Tech
 
 #### Open source
 
-**[csv-twinread](https://github.com/wsx5031060310guy/csv-twinread)** finds the cells where pandas and DuckDB read the same CSV differently. On the public airport-codes dataset, pandas reads the text `NA` as missing, so 39,935 airports lose their continent (North America) without a warning.
+**[twinread](https://github.com/wsx5031060310guy/twinread)**: each tool reads one input with several popular libraries on their default settings and shows where they disagree, before the difference reaches production.
+
+| Tool | Compares |
+| --- | --- |
+| [csv-twinread](https://github.com/wsx5031060310guy/csv-twinread) | pandas and DuckDB reading the same CSV |
+| [env-twinread](https://github.com/wsx5031060310guy/env-twinread) | python-dotenv, Node, npm `dotenv`, docker compose and kubectl reading the same `.env` file |
+| [cron-twinread](https://github.com/wsx5031060310guy/cron-twinread) | six Python and Node scheduler libraries reading the same cron expression |
+| [date-twinread](https://github.com/wsx5031060310guy/date-twinread) | Python and JavaScript parsers reading the same date string |
+
+For example, on the public airport-codes dataset pandas reads the text `NA` as missing, so 39,935 airports lose their continent (North America) without a warning:
 
 ```bash
-pip install csv-twinread
-twinread data.csv
+uvx csv-twinread data.csv
 ```
 
-It also ships an agent skill, so coding agents run the check before they swap CSV readers. [PyPI](https://pypi.org/project/csv-twinread/)
+All four are on PyPI and ship agent skills, so coding agents run the check before they swap readers. In Claude Code, `/plugin marketplace add wsx5031060310guy/twinread` and then `/plugin install twinread@twinread` adds all four skills.
 
 #### Products for Taiwan's small businesses
 
